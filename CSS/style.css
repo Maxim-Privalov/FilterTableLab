@@ -1,0 +1,41 @@
+table {
+    border: 2px solid silver;
+    border-collapse: separate;
+    border-spacing: 0px;
+    color: black;
+}
+
+th, td {
+    padding: 0.2em;
+    border: 2px solid silver;
+}
+
+th {
+    background: silver;
+}
+
+td {
+    background: lightgray;
+}
+
+form {
+    margin: 1.5rem;
+    width: 300px;
+}
+
+label {
+    display: inline-block;
+    width: 80px;
+}
+
+input.mini {
+    width: 50px;
+}
+
+#filterAndSort {
+    display: inline-block;
+}
+
+#filterAndSort > form {
+    display: inline-block;
+}
